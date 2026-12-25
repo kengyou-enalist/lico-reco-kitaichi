@@ -1,0 +1,25 @@
+{
+  "name": "リコリス リコイル 期待値算出アプリ",
+  "short_name": "リコリコ期待値",
+  "description": "リコリス リコイル リコリス リコイル 期待値算出アプリ",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#2c1712",
+  "theme_color": "#2c1712",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
